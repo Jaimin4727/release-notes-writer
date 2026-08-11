@@ -56,7 +56,7 @@ refactor(core): restructure parser
 BREAKING CHANGE: the parse() signature changed.
 ```
 
-`parse_commits` → 5 structured entries (2 breaking). `suggest_version` with `currentVersion: "1.2.3"` → **`2.0.0`** (`major`, because there is a breaking change). `render_changelog` with `version: "2.0.0"`, `date: "2026-08-10"`, `repoUrl: "https://github.com/acme/widgets"` →
+`parse_commits` → 5 structured entries (2 breaking). `suggest_version` with `currentVersion: "1.2.3"` → **`2.0.0`** (`major`, because there is a breaking change). `render_changelog` with `version: "2.0.0"`, `date: "2026-08-10"`, `repoUrl: "https://github.com/Jaimin4727/release-notes-writer"` produces this exact Markdown:
 
 ```markdown
 ## [2.0.0] - 2026-08-10
@@ -68,14 +68,20 @@ BREAKING CHANGE: the parse() signature changed.
 
 ### Added
 
-- **api:** add pagination to list endpoint ([#123](https://github.com/acme/widgets/pull/123), …)
+- **api:** add pagination to list endpoint ([#123](https://github.com/Jaimin4727/release-notes-writer/pull/123))
+- drop node 16 support
+
+### Changed
+
+- bump deps
+- **core:** restructure parser
 
 ### Fixed
 
 - **ui:** correct button alignment
 ```
 
-If `repoUrl` is omitted, `#123` renders as plain text and a warning is returned — the tool never invents a link.
+Notes on the output: entries are grouped into the canonical Keep-a-Changelog order (Added → Changed → Fixed), breaking changes are surfaced in their own section, and the `#123` PR reference becomes a link because a valid `repoUrl` was supplied. If `repoUrl` is omitted, `#123` renders as plain text and a warning is returned — the tool never invents a link. (Commit references would also be linked here if each commit carried a hash.)
 
 ## Development
 
