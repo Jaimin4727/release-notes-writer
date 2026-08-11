@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "release-notes-writer",
+  "displayName": "Release Notes Writer",
+  "version": "0.1.0",
+  "description": "Turn a git commit range into audience-tuned release docs: parse Conventional Commits, suggest the next semver, and render a Keep-a-Changelog section — deterministically, so versions, PR numbers, and commit hashes are never hallucinated. Skills produce developer changelogs, customer release notes, exec summaries, and announcements from one parse.",
+  "author": {
+    "name": "Jaimin Bhanderi",
+    "email": "jaimin.bhanderi@outlook.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "changelog",
+    "release-notes",
+    "conventional-commits",
+    "semver",
+    "keep-a-changelog",
+    "git",
+    "versioning"
+  ],
+  "hooks": "./hooks/hooks.json",
+  "mcpServers": "./.mcp.json"
+}

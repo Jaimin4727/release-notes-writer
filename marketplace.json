@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "release-notes-writer-marketplace",
+  "owner": {
+    "name": "Jaimin Bhanderi",
+    "email": "jaimin.bhanderi@outlook.com"
+  },
+  "plugins": [
+    {
+      "name": "release-notes-writer",
+      "source": ".",
+      "description": "Turn a git commit range into audience-tuned release docs: parse Conventional Commits, suggest the next semver, and render a Keep-a-Changelog section — deterministically, so versions, PR numbers, and commit hashes are never hallucinated.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "keywords": [
+        "changelog",
+        "release-notes",
+        "conventional-commits",
+        "semver",
+        "keep-a-changelog"
+      ]
+    }
+  ]
+}
