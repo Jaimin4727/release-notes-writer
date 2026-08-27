@@ -27,7 +27,12 @@ claude --plugin-dir /path/to/release-notes-writer
 
 ### Install as a personal plugin
 
-Copy the `release-notes-writer/` directory into your Claude Code plugins directory, or install from a marketplace entry (see `marketplace.json`).
+Copy the `release-notes-writer/` directory into your Claude Code plugins directory, or install from this repo's marketplace manifest (`.claude-plugin/marketplace.json`):
+
+```
+/plugin marketplace add Jaimin4727/release-notes-writer
+/plugin install release-notes-writer@release-notes-writer-marketplace
+```
 
 The plugin ships a **pre-built, dependency-free bundle** (`server/dist/index.cjs`), so there is no `npm install` at install time.
 
